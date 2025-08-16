@@ -1,0 +1,232 @@
+
+
+input, select, button {
+    margin-top: 5px;
+    padding: 8px;
+    width: 100%;
+    max-width: 300px;
+}
+.ajout {
+    font-size: 20px;
+    background:#3CA2A6;
+    font-weight: bold;
+}
+.ajout:hover {
+    background: #52dfe3;
+    transition: all 0.3s ease;
+}
+.form-group {
+   
+    position: relative;
+    margin-bottom: 20px;
+    justify-content: center;
+}
+.form-container h2, .edit-form h2 {
+    text-align: center;
+    color: #E76F51;
+    font-size: 40px;
+}
+.form-group input,select {
+    margin-left: 40px;
+    margin-bottom: 10px;
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.548);
+}
+.form-group label {
+    margin-left: 40px;
+    position: absolute;
+    top: 50%;
+    left: 10px;
+    transform: translateY(-90%);
+    background: rgb(255, 255, 255);
+    border-radius: 50px;
+    padding: 0 5px;    
+    transition: all 0.3s ease;
+    pointer-events: none;
+    top: 5px;
+    font-size: 20px;
+    color: rgb(32, 32, 32);
+    font-weight: bold;
+}
+/* .form-group input:focus + label,
+.form-group input:not(:placeholder-shown) + label {
+    top: 5px;
+    font-size: 20px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+} */
+#bouton {
+    display: inline-block;
+    padding: 15px;
+    margin-left: 10%;
+    width: max-content;
+}
+.btn {
+    font-weight: bold;
+    font-size: 20px;
+    background: #72ec76;
+    padding: 10px;
+    margin: 20px;
+    transition: all 0.3s ease;
+}
+.btn1 {
+    background: #ec7272;
+    font-weight: bold;
+    font-size: 20px;
+    padding: 10px;
+    margin: 20px;
+    transition: all 0.3s ease;
+}
+button {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    width: max-content;
+}
+.btn:hover {
+    background: #01ee0d;
+}
+.btn1:hover {
+    background: #ee0101;
+}
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+    box-shadow: 40px 40px 40px rgba(0, 0, 0, 0.548);
+}
+table, th, td {
+    border: 1px solid #ddd;
+}
+th, td {
+    padding: 1px;
+    text-align: center;
+}
+th {
+    background-color: #2D6A4F;
+    font-size: 20px;
+    color: white;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+}
+.th_act {
+    width: 250px;
+}
+   .form-container, .edit-form {
+      display: none;
+      position: fixed;
+      top: 55%;
+      left: 60%;
+      transform: translate(-50%, -50%) scale(0.8);
+      width: 400px;
+      background-color: #D4FAD1;
+      box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.582);
+      padding: 20px;
+      border-radius: 10px;
+      z-index: 1000;
+      opacity: 0;
+      transition: transform 0.5s ease, opacity 0.6s ease;
+  }
+  
+  .form-container.active, .edit-form.active {
+      display: block;
+      opacity: 1;
+      transform: translate(-50%, -50%) scale(1);
+  }
+.img_ic {
+    width: 25px;
+    height: 20px;
+}
+.btn3 {
+    position: relative;
+    background: none;
+    border: none;
+    cursor: pointer;
+    display: inline-block;
+    padding: 10px;
+}
+.overlay {
+    position: absolute;
+    bottom: 35px;
+    left: 50%;
+    transform: translateX(-50%);
+    color: rgb(64, 63, 63);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 12px;
+    opacity: 0;
+    transition: opacity 1s ease;
+    white-space: nowrap;
+}
+.btn3:hover .overlay {
+    opacity: 1;
+}
+table tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+table tr:nth-child(odd) {
+    background-color: #ffffff;
+}
+
+
+#rech{
+    width: max-content;
+    position: fixed;
+    color: white;
+   left: 80%;
+   top: 115px;
+}
+
+#rech:hover span {
+    opacity: 1;
+    max-width: 300px; /* Largeur suffisante pour le texte */
+    margin-left: 10px;
+    font-size: 20px;
+}
+#rech img {
+    width: 50px;
+    height: 50px;
+    transition: transform 1s;
+    border: 5px solid white;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.263);
+    border-radius: 40px;
+}
+
+#rech span {
+    opacity: 0;
+    max-width: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-decoration: none;
+    font-size: 20px;
+    transition: opacity 1s, max-width 1s, margin-left 1s, font-size 5s;
+    margin-left: 0;
+}
+
+#rech:hover {
+    background: rgba(0, 0, 0, 0.1);
+    transform: scale(1.05);
+   
+}
+
+#rech:hover img {
+   transform: rotate(10deg);
+    margin-left: 5px;
+    width: 40px;
+    height: 40px;
+}
+
+#rech:hover span {
+    opacity: 1;
+    max-width: 200px; /* Largeur suffisante pour le texte */
+    margin-left: 10px;
+    text-decoration: none;
+    font-size: 20px;
+}
